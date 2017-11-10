@@ -11,20 +11,20 @@ Paterva refer to "_[dead end](https://docs.paterva.com/en/developer-portal/custo
 
 Their purpose is to enhance link analysis rather then undergo transformation.
 
-### cmlh.LinkAnalysis
-The `cmlh.LinkAnalysis` entity is intended to enhance link analysis within Maltego through the implementation of a different colored `Bookmark`.
+### cmlh.Node
+The `cmlh.Node` entity is intended to enhance link analysis within Maltego through the implementation of a different colored `Bookmark`.
 
 | Display Name  | Short Description | Unique type name    | Inheritance | Icons                        |
 | ------------- | ------------------| ------------------- | ----------- | ---------------------------- |
-| _Link Analysis_ | _Link Analysis_ | `cmlh.LinkAnalysis` | None        | `Viewlets` -> `MaltegoGraph` |
+| _Node_ | _Connection between nodes_ | `cmlh.Node` | None        | `Viewlets` -> `MaltegoGraph` |
 
 | Name         | Type   | Required | Read Only | Display Name  | Description                                   | Default Value | Sample Value|
 | ------------ | ------ | -------- | --------- | ------------- | --------------------------------------------- | -------------- | ----------- |
-| `linkAnalysis` | `String` | `Checked`  | `Unchecked` | _Link Analysis_ | _A flag_ | _True_ | _False_       |
+| `node` | `String` | `Checked`  | `Unchecked` | _Node_ | _Connection between nodes_ | _True_ | _False_       |
 
 | Plural Display Name | Palette item |
 | ------------------- | ------------ |
-| _Link Analyses_     | `Unchecked`  |
+| _Nodes_     | `Unchecked`  |
  
 ### cmlh.Error
 The `cmlh.Error` entity represents an adverse HTTP Status returned by the upstream API and inherits from the `cmlh.LinkAnalysis` parent entity.
