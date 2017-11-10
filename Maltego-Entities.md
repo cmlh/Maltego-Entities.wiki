@@ -14,8 +14,32 @@ Their purpose is to enhance link analysis rather then transformation.
 ### cmlh.LinkAnalysis
 The `cmlh.LinkAnalysis` entity is intended to enhance link analysis within Maltego through the implementation of a different colored `Bookmark`.
 
+| Display Name  | Short Description | Unique type name    | Inheritance | Icons                        |
+| ------------- | ------------------| ------------------- | ----------- | ---------------------------- |
+| _Link Analysis_ | _Link Analysis_ | `cmlh.LinkAnalysis` | None        | `Viewlets` -> `MaltegoGraph` |
+
+| Name         | Type   | Required | Read Only | Display Name  | Description                                   | Default Value | Sample Value|
+| ------------ | ------ | -------- | --------- | ------------- | --------------------------------------------- | -------------- | ----------- |
+| `linkAnalysis` | `String` | `Checked`  | `Unchecked` | _Link Analysis_ | _A flag_ | _True_ | _False_       |
+
+| Plural Display Name | Palette item |
+| ------------------- | ------------ |
+| _Link Analyses_     | `Unchecked`  |
+ 
 ### cmlh.Error
 The `cmlh.Error` entity represents an adverse HTTP Status returned by the upstream API and inherits from the `cmlh.LinkAnalysis` parent entity.
 
 ### hibp.v2.DataClass
-The `hibp.v2.DataClass` entity represents ["_an attribute of a record compromised in a breach_"](https://haveibeenpwned.com/api/v2/#AllDataClasses) and inherits from the `cmlh.LinkAnalysis` parent entity.
+The `hibp.v2.DataClass` entity represents ["_an attribute of a record compromised in a breach_"](https://haveibeenpwned.com/api/v2/#AllDataClasses).
+
+| Display Name  | Short Description | Unique type name  | Inheritance | Icons                    |
+| ------------- | ------------------| ----------------- | ----------- | ------------------------ |
+| _Data Class_  | _An attribute of a record compromised in a breach_ | `hibp.v2.DataClass` | None |  |
+
+| Name         | Type   | Required | Read Only | Display Name  | Description                                   | Default Value | Sample Value|
+| ------------ | ------ | -------- | --------- | ------------- | --------------------------------------------- | -------------- | ----------- |
+| `dataClass` | `String` | `Checked`  | `Unchecked` | _Data Class_ | _An attribute of a record compromised in a breach_ | _Passwords_ | _Dates of birth_ |
+
+| Plural Display Name | Palette item |
+| ------------------- | ------------ |
+| _Data Classes_      | `Unchecked`  |
