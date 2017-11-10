@@ -9,7 +9,7 @@ This design pattern is based on the expectation that end users will attempt to s
 
 Paterva refer to "_[dead end](https://docs.paterva.com/en/developer-portal/custom-entities/)_" entities as those "_[which do not have any transforms that can be run on them](https://docs.paterva.com/en/developer-portal/custom-entities/)_"
 
-Their purpose is to enhance link analysis rather then transformation.
+Their purpose is to enhance link analysis rather then undergo transformation.
 
 ### cmlh.LinkAnalysis
 The `cmlh.LinkAnalysis` entity is intended to enhance link analysis within Maltego through the implementation of a different colored `Bookmark`.
