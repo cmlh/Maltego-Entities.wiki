@@ -82,7 +82,7 @@ The `hibp.v2.DataClass` entity represents ["_an attribute of a record compromise
 
 | Name         | Type   | Required | Read Only | Display Name  | Description                                   | Default Value | Sample Value|
 | ------------ | ------ | -------- | --------- | ------------- | --------------------------------------------- | -------------- | ----------- |
-| `dataClass` | `String` | `Checked`  | `Unchecked` | _Data Class_ | _An attribute of a record compromised in a breach_ | _Passwords_ | _Dates of birth_ |
+| `dataclass` | `String` | `Checked`  | `Unchecked` | _Data Class_ | _An attribute of a record compromised in a breach_ | _Passwords_ | _Dates of birth_ |
 
 | Plural Display Name | Palette item |
 | ------------------- | ------------ |
