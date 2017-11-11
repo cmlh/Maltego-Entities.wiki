@@ -1,7 +1,7 @@
 # Custom Entities
 
 ## cmlh.Error
-The `cmlh.Error` entity represents an adverse HTTP Status returned by the upstream API.
+The `cmlh.Error` entity represents an unrecoverable error.
 
 | Display Name  | Short Description | Unique type name    | Inheritance | Icons                        |
 | ------------- | ------------------| ------------------- | ----------- | ---------------------------- |
@@ -9,7 +9,7 @@ The `cmlh.Error` entity represents an adverse HTTP Status returned by the upstre
 
 | Category |
 | --- |
-| _Error_ |
+| _Have I Been Pwned_ |
 
 | Name         | Type   | Required | Read Only | Display Name  | Description                                   | Default Value | Sample Value|
 | ------------ | ------ | -------- | --------- | ------------- | --------------------------------------------- | -------------- | ----------- |
@@ -68,6 +68,13 @@ The `cmlh.Node` entity is intended to enhance link analysis within Maltego throu
 | Plural Display Name | Palette item |
 | ------------------- | ------------ |
 | _Nodes_     | `Unchecked`  |
+
+## hibp.Error
+The `hibp.Error` entity represents an adverse HTTP Status returned by the upstream "Have I Been Pwned?" API.
+
+| Display Name  | Short Description | Unique type name    | Inheritance | Icons                        |
+| ------------- | ------------------| ------------------- | ----------- | ---------------------------- |
+| _Error_ | _Error returned from upstream_ | `cmlh.error` | None        |  |
 
 ### hibp.v2.DataClass
 The `hibp.v2.DataClass` entity represents ["_an attribute of a record compromised in a breach_"](https://haveibeenpwned.com/api/v2/#AllDataClasses).
