@@ -3,9 +3,9 @@
 ## cmlh.Error
 The `cmlh.Error` entity represents an unrecoverable error.
 
-| Display Name  | Short Description | Unique type name    | Inheritance | Icons                        |
-| ------------- | ------------------| ------------------- | ----------- | ---------------------------- |
-| _Error_ | _Error returned from upstream_ | `cmlh.error` | None        |  |
+| Display Name  | Short Description | Unique type name | Inheritance | Icons |
+| ------------- | ------------------| ---------------- | ----------- | ----- |
+| _Error_ | _Upstream Error Message_ | `cmlh.error` | None |  |
 
 | Category |
 | --- |
@@ -22,30 +22,6 @@ The `cmlh.Error` entity represents an unrecoverable error.
 | ------------------- | ------------ |
 | _Errors_     | `Unchecked`  |
 
-## hibp.v2.Password
-The `hibp.Password` entity represents a plaintext password submitted to ["_Pwned Passwords_"](https://haveibeenpwned.com/api/v2/#PwnedPasswords).
-
-This design pattern is based on the expectation that end users will attempt to submit a value which is not related to a password, such as the value of all selected [`maltego.Phrase`](https://docs.paterva.com/en/entity-guide/standard_entities/personal/Phrase/) entities on their [Maltego] graph.
-
-The `hibp.Password` entity inherits from the [`maltego.Hash`](https://docs.paterva.com/en/entity-guide/standard_entities/personal/Phrase/) parent entity.
-
-| Display Name  | Short Description | Unique type name    | Inheritance | Icons                        |
-| ------------- | ------------------| ------------------- | ----------- | ---------------------------- |
-| _Password_ | _Password_ | `hibp.v2.Password` | `maltego.Phrase` | `Technology` -> `Password` |
-
-| Category |
-| --- |
-| _Have I Been Pwned?_ |
-
-| Name         | Type   | Required | Read Only | Display Name  | Description                                   | Default Value | Sample Value|
-| ------------ | ------ | -------- | --------- | ------------- | --------------------------------------------- | -------------- | ----------- |
-| `password` | `String` | `Checked`  | `Unchecked` | _Password_ | _Plaintext Password_ | _Password_ | _Password_ |
-| `sha1` | `String` | `Checked`  | `Unchecked` | _SHA-1_ | _SHA-1 Hash_ | _8BE3C943B1609FFFBFC51AAD666D0A04ADF83C9D_ | _8BE3C943B1609FFFBFC51AAD666D0A04ADF83C9D_ |
-
-| Plural Display Name | Palette item |
-| ------------------- | ------------ |
-| _Passwords_     | `Checked`  |
-
 ## "Dead End"
 
 Paterva refer to "_[dead end](https://docs.paterva.com/en/developer-portal/custom-entities/)_" entities as those "_[which do not have any transforms that can be run on them](https://docs.paterva.com/en/developer-portal/custom-entities/)_"
@@ -61,7 +37,7 @@ The `cmlh.Node` entity is intended to enhance link analysis within Maltego throu
 
 | Category |
 | --- |
-| _Link Analysis_ |
+| _cmlh_ |
 
 | Name         | Type   | Required | Read Only | Display Name  | Description                                   | Default Value | Sample Value|
 | ------------ | ------ | -------- | --------- | ------------- | --------------------------------------------- | -------------- | ----------- |
@@ -71,28 +47,4 @@ The `cmlh.Node` entity is intended to enhance link analysis within Maltego throu
 | ------------------- | ------------ |
 | _Nodes_     | `Unchecked`  |
 
-## hibp.Error
-The `hibp.Error` entity represents an adverse HTTP Status returned by the upstream "Have I Been Pwned?" API.
 
-| Display Name  | Short Description | Unique type name    | Inheritance | Icons                        |
-| ------------- | ------------------| ------------------- | ----------- | ---------------------------- |
-| _Error_ | _Error returned from upstream_ | `hibp.error` | None        |  |
-
-### hibp.v2.DataClass
-The `hibp.v2.DataClass` entity represents ["_an attribute of a record compromised in a breach_"](https://haveibeenpwned.com/api/v2/#AllDataClasses).
-
-| Display Name  | Short Description | Unique type name  | Inheritance | Icons                    |
-| ------------- | ------------------| ----------------- | ----------- | ------------------------ |
-| _Data Class_  | _An attribute of a record compromised in a breach_ | `hibp.v2.DataClass` | None |  |
-
-| Category |
-| --- |
-| _Have I Been Pwned?_ |
-
-| Name         | Type   | Required | Read Only | Display Name  | Description                                   | Default Value | Sample Value|
-| ------------ | ------ | -------- | --------- | ------------- | --------------------------------------------- | -------------- | ----------- |
-| `dataclass` | `String` | `Checked`  | `Unchecked` | _Data Class_ | _An attribute of a record compromised in a breach_ | _Passwords_ | _Dates of birth_ |
-
-| Plural Display Name | Palette item |
-| ------------------- | ------------ |
-| _Data Classes_      | `Unchecked`  |
