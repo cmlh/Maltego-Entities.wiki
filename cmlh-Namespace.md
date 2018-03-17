@@ -33,7 +33,7 @@ The `cmlh.Node` entity is intended to enhance link analysis within Maltego throu
 
 | Display Name  | Short Description | Unique type name    | Inheritance | Icons                        |
 | ------------- | ------------------| ------------------- | ----------- | ---------------------------- |
-| _Node_ | _Connection between nodes_ | `cmlh.Node` | None        | `Viewlets` -> `MaltegoGraph` |
+| _Node_ | _Link analysis_ | `cmlh.Node` | None        | `Viewlets` -> `MaltegoGraph` |
 
 | Category |
 | --- |
@@ -41,7 +41,7 @@ The `cmlh.Node` entity is intended to enhance link analysis within Maltego throu
 
 | Name         | Type   | Required | Read Only | Display Name  | Description                                   | Default Value | Sample Value|
 | ------------ | ------ | -------- | --------- | ------------- | --------------------------------------------- | -------------- | ----------- |
-| `node` | `String` | `Checked`  | `Unchecked` | _Node_ | _Connection between nodes_ | _True_ | _False_       |
+| `node` | `String` | `Checked`  | `Unchecked` | _Node_ | _Link analysis_ | _True_ | _False_       |
 
 | Plural Display Name | Palette item |
 | ------------------- | ------------ |
